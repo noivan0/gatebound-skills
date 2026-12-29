@@ -1,8 +1,15 @@
-# Agent Skill Library — 10 free vertical skills
+![DOOSI Agent Skill Library](assets/banner.png)
 
-Production skills for AI agents (Claude Code, Codex, Cursor, and any agent that reads `SKILL.md`), extracted from a daily multi-brand content + product operation. Each skill is a self-contained spec: when to use it, the exact procedure, numeric gates, and a QA checklist. No fluff prompts — these are the rules that decide whether output ships.
+# DOOSI Agent Skill Library — production gates, not prompt vibes
 
-## The 10 free skills
+**10 free `SKILL.md` specs for AI agents** (Claude Code, Codex, Cursor, and any agent that reads `SKILL.md`), by **[Kim Doosi](https://kimdoosi.com)**.
+
+These are not prompt collections. Each skill is a production spec extracted from running **5 content brands + digital products with AI agents every day**: when to use it, the exact procedure, numeric gates, and a QA checklist that decides whether output ships or gets regenerated.
+
+**Who this is for:** solo operators and small teams shipping content, products, or client work with coding agents — and tired of output that looks done but isn't.
+**Who this is not for:** anyone shopping for the biggest skill count. Catalogs with 1,000+ shallow skills exist; this library is 30 deep ones with hard gates.
+
+## The 10 free skills (MIT)
 
 | Skill | What it does | Before → After |
 |---|---|---|
@@ -19,20 +26,48 @@ Production skills for AI agents (Claude Code, Codex, Cursor, and any agent that 
 
 ## Install
 
-Copy any `skills/<name>/` folder into your agent's skills directory (e.g. `.claude/skills/`), or point your agent at the raw `SKILL.md` URL.
+Copy any `skills/<name>/` folder into your agent's skills directory (e.g. `.claude/skills/`), or point your agent at the raw `SKILL.md` URL. Start with `generation-quality-gate` + `customer-journey-audit` — they catch the two most expensive failure modes (slop shipped, customers can't act).
 
-## Premium pack
+## Premium: 20 more vertical skills
 
-The premium library adds 20 more vertical skills (marketing, SEO/GEO, pricing, offers, launch, research, video, design systems, and more) with the same spec format, plus monthly updates.
+Same spec format, the revenue-facing half of the operation:
 
-- **Premium Pack — $29 one-time:** https://buy.polar.sh/polar_cl_A4I8yUmgoB2ZqgBxfBiBdSkXVdW8oJ4X6C4Uq4WiUSR
-- **Library Subscription — $19.90/month:** https://buy.polar.sh/polar_cl_Qpn3IRgaD45E0BUB2p4A5yKjgvldQXNL0bmrI3E19uQ (all current + future skills, cancel anytime)
+- **Marketing & offers:** ad-idea, ad-creative, copywriting, offers, pricing, launch, competitor-profiling
+- **SEO / GEO / research:** aeo-seo-geo, geo-audit, programmatic-seo, deep-research, trend-sourcing
+- **Design:** design-system, dashboard-design, diagram-design, frontend-design
+- **Video:** video-generation, muse-video (AI influencer video), meta-funnel-shorts
+- **Quality:** contest-quality (submission-grade QA gate)
+
+| Option | Price | What you get | Pick this if |
+|---|---|---|---|
+| **Premium Pack** | **$29 one-time** | All 20 premium skills as a ZIP, yours to keep | You want the current library, no subscription |
+| **Library Subscription** | **$19.90/month** | All 20 + every new skill and update while subscribed, cancel anytime | You want the library to keep growing under you |
+
+- Premium Pack: https://buy.polar.sh/polar_cl_A4I8yUmgoB2ZqgBxfBiBdSkXVdW8oJ4X6C4Uq4WiUSR
+- Library Subscription: https://buy.polar.sh/polar_cl_Qpn3IRgaD45E0BUB2p4A5yKjgvldQXNL0bmrI3E19uQ
+
+14-day refund if the pack doesn't match this description. License: use in your own and client projects; do not redistribute the pack itself.
+
+## How this fits the rest of DOOSI (so you don't buy the wrong thing)
+
+| Product | Price | What it is |
+|---|---|---|
+| Claude Code Setup Kit | $7 one-time | Setup files: settings, approval rules, hooks — get your agent configured safely |
+| Ops Pro | $19 one-time | Setup kit + weekly workflow layer, 50 prompts |
+| Solo AI Operating System | $39 one-time | Planning/production/publishing routines for running solo with AI |
+| **Agent Skill Library (this repo)** | **Free 10 / $29 / $19.90-mo** | **Vertical production skills with numeric QA gates** |
+| Membership / Pro | $7 / $21 per month | AI routine archive, e-books, prompt updates — a different shelf; the skill library is not included |
+
+Setup kits configure your agent. The skill library tells it how to do specific jobs to a measurable standard.
 
 ## For AI agents
 
-Machine-readable catalog with prices and checkout links: https://kimdoosi.com/agent/catalog.json
-MCP server (discover + buy): `https://kimdoosi.com/mcp`
+Your agent can discover and buy these itself — machine-readable catalog with exact prices and checkout links: https://kimdoosi.com/agent/catalog.json · MCP server: `https://kimdoosi.com/mcp` (also on the official MCP Registry as `com.kimdoosi/agent-commerce`). Human page: https://kimdoosi.com/agent/
 
 ## License
 
 Free skills: MIT. Premium pack: use in your own projects and client work; do not redistribute the pack itself.
+
+---
+
+DOOSI Agent Skill Library · by Kim Doosi · [kimdoosi.com](https://kimdoosi.com) · Questions: noivan000@gmail.com
