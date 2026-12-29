@@ -1,6 +1,6 @@
-![DOOSI Agent Skill Library](assets/banner.png)
+![Gatebound Skills](assets/banner.png)
 
-# DOOSI Agent Skill Library — production gates, not prompt vibes
+# Gatebound Skills — production gates, not prompt vibes
 
 **10 free `SKILL.md` specs for AI agents** (Claude Code, Codex, Cursor, and any agent that reads `SKILL.md`), by **[Kim Doosi](https://kimdoosi.com)**.
 
@@ -48,17 +48,17 @@ Same spec format, the revenue-facing half of the operation:
 
 14-day refund if the pack doesn't match this description. License: use in your own and client projects; do not redistribute the pack itself.
 
-## How this fits the rest of DOOSI (so you don't buy the wrong thing)
+## How Gatebound fits the rest of the shelf (so you don't buy the wrong thing)
 
 | Product | Price | What it is |
 |---|---|---|
 | Claude Code Setup Kit | $7 one-time | Setup files: settings, approval rules, hooks — get your agent configured safely |
 | Ops Pro | $19 one-time | Setup kit + weekly workflow layer, 50 prompts |
 | Solo AI Operating System | $39 one-time | Planning/production/publishing routines for running solo with AI |
-| **Agent Skill Library (this repo)** | **Free 10 / $29 / $19.90-mo** | **Vertical production skills with numeric QA gates** |
-| Membership / Pro | $7 / $21 per month | AI routine archive, e-books, prompt updates — a different shelf; the skill library is not included |
+| **Gatebound Skills (this repo)** | **Free 10 / $29 / $19.90-mo** | **Vertical production skills with numeric QA gates** |
+| Membership / Pro | $7 / $21 per month | AI routine archive, e-books, prompt updates — a different shelf; Gatebound Skills is not included |
 
-Setup kits configure your agent. The skill library tells it how to do specific jobs to a measurable standard.
+Setup kits configure your agent. Gatebound tells it how to do specific jobs to a measurable standard.
 
 ## For AI agents
 
@@ -70,4 +70,11 @@ Free skills: MIT. Premium pack: use in your own projects and client work; do not
 
 ---
 
-DOOSI Agent Skill Library · by Kim Doosi · [kimdoosi.com](https://kimdoosi.com) · Questions: noivan000@gmail.com
+Gatebound Skills · by Kim Doosi · [kimdoosi.com](https://kimdoosi.com) · Questions: noivan000@gmail.com
+
+## More from Kim Doosi
+- **GateStart Kit ($7)** — Approval gates first: Claude Code setup files, hooks and checklists. https://kimdoosi.com/en/pricing?utm_source=github&utm_campaign=gatestart
+- **GateOps Pro ($19)** — The weekly operating layer: 6 repeat workflows, 50 situational prompts.
+- **SoloOps OS ($39)** — One person, run by numbers: planning/production/publishing routines as one OS.
+- **KRAYT Boundary Check ($1,900)** — Know where your agent can break out: 12 boundary checks with canary tests. https://kimdoosi.com/en/krayt/?utm_source=github&utm_campaign=krayt
+- **AgentShelf Setup ($1,900)** — Sell to AI agents: MCP catalog, registry listing, checkout routing. https://kimdoosi.com/agent/?utm_source=github&utm_campaign=agentshelf
